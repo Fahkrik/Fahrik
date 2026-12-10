@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+
+# Project runtime
+.env
+logs/
+tmp/
+bin/
+data/
+*.log
+*.sqlite
+*.sqlite3
+*.db
+
+# VS Code
+.vscode/*.local.json
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Tests artifacts
+.pytest_cache/
+tests/_artifacts/

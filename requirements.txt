@@ -1,0 +1,10 @@
+﻿aiogram==3.13.1
+aiosqlite==0.20.0
+python-dotenv==1.0.1
+pydantic==2.8.2
+faster-whisper==1.2.1
+yt-dlp
+opencv-python-headless==4.10.0.84
+numpy>=1.26
+imageio-ffmpeg==0.5.1
+scenedetect==0.6.4
